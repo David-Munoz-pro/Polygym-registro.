@@ -526,6 +526,14 @@
                 enlace.click(); 
             });
         }
+                // --- VALIDACIÓN: BLOQUEAR LETRAS EN TIEMPO REAL ---
+        document.getElementById('boleta').addEventListener('input', function (e) {
+            this.value = this.value.replace(/[^0-9]/g, '');
+        });
+
+        document.getElementById('Numero').addEventListener('input', function (e) {
+            this.value = this.value.replace(/[^0-9]/g, '');
+        });
 
         
 
